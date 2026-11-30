@@ -111,7 +111,7 @@ jobs:
       # self-hosted-runner cleanup. The CLI is unrestricted and predictable.
       - name: Install gitleaks
         env:
-          GITLEAKS_VERSION: 8.30.0
+          GITLEAKS_VERSION: 8.30.1
         run: |
           set -euo pipefail
           rm -rf /tmp/gitleaks-install && mkdir -p /tmp/gitleaks-install
